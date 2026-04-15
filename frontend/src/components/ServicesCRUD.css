@@ -1,0 +1,249 @@
+.crud-container {
+  background: white;
+  border: 1px solid #ccc;
+  padding: 20px;
+  margin: 0 auto;
+}
+
+.crud-header {
+  border-bottom: 2px solid #000;
+  padding-bottom: 15px;
+  margin-bottom: 20px;
+}
+
+.crud-header h1 {
+  font-size: 2em;
+  margin-bottom: 5px;
+}
+
+.crud-header p {
+  font-size: 0.9em;
+  color: #666;
+}
+
+.error-message {
+  background-color: #ffe6e6;
+  border: 1px solid #cc0000;
+  color: #cc0000;
+  padding: 10px;
+  margin: 15px 0;
+}
+
+.crud-actions {
+  margin-bottom: 20px;
+}
+
+.btn {
+  padding: 8px 15px;
+  border: 1px solid #000;
+  background-color: white;
+  color: black;
+  font-size: 0.9em;
+  cursor: pointer;
+  margin-right: 5px;
+}
+
+.btn:hover {
+  background-color: #f0f0f0;
+}
+
+.btn:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+.btn-primary {
+  background-color: #e0e0e0;
+}
+
+.btn-success {
+  background-color: #e0e0e0;
+}
+
+.btn-secondary {
+  background-color: #f0f0f0;
+}
+
+.btn-sm {
+  padding: 5px 10px;
+  font-size: 0.85em;
+}
+
+.btn-edit {
+  background-color: white;
+  border: 1px solid #000;
+}
+
+.btn-delete {
+  background-color: white;
+  border: 1px solid #000;
+}
+
+/* Form Styles */
+.form-card {
+  background: white;
+  padding: 20px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+}
+
+.form-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.3em;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.form-group {
+  margin-bottom: 15px;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+  font-size: 0.9em;
+}
+
+.form-group input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ccc;
+  font-size: 0.9em;
+  font-family: Arial, sans-serif;
+}
+
+.form-group input:focus {
+  outline: 2px solid #000;
+}
+
+.form-group input:disabled {
+  background-color: #f0f0f0;
+  cursor: not-allowed;
+}
+
+.form-actions {
+  display: flex;
+  gap: 10px;
+  margin-top: 15px;
+}
+
+.form-actions button {
+  flex: 1;
+}
+
+/* Table Styles */
+.table-card {
+  background: white;
+  padding: 20px;
+  border: 1px solid #ccc;
+}
+
+.table-card h2 {
+  margin-bottom: 15px;
+  font-size: 1.3em;
+  border-bottom: 1px solid #ccc;
+  padding-bottom: 10px;
+}
+
+.loading {
+  text-align: center;
+  color: #666;
+  padding: 15px;
+}
+
+.no-data {
+  text-align: center;
+  color: #666;
+  padding: 30px 0;
+}
+
+.table-wrapper {
+  overflow-x: auto;
+}
+
+.services-table {
+  width: 100%;
+  border-collapse: collapse;
+  margin-top: 10px;
+}
+
+.services-table thead {
+  background-color: #e0e0e0;
+  border-bottom: 2px solid #000;
+}
+
+.services-table th {
+  padding: 10px;
+  text-align: left;
+  font-weight: bold;
+  border-right: 1px solid #ccc;
+}
+
+.services-table th:last-child {
+  border-right: none;
+}
+
+.services-table td {
+  padding: 10px;
+  border-bottom: 1px solid #ccc;
+  border-right: 1px solid #ccc;
+}
+
+.services-table td:last-child {
+  border-right: none;
+}
+
+.services-table tbody tr:hover {
+  background-color: #f9f9f9;
+}
+
+.code-badge {
+  display: inline-block;
+  background-color: #e0e0e0;
+  border: 1px solid #999;
+  padding: 3px 8px;
+  font-size: 0.85em;
+  font-weight: bold;
+}
+
+.price {
+  font-weight: bold;
+}
+
+.actions {
+  display: flex;
+  gap: 5px;
+  flex-wrap: wrap;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .crud-header h1 {
+    font-size: 1.5em;
+  }
+
+  .services-table {
+    font-size: 0.85em;
+  }
+
+  .services-table th,
+  .services-table td {
+    padding: 8px;
+  }
+
+  .btn-sm {
+    padding: 4px 8px;
+    font-size: 0.8em;
+  }
+
+  .actions {
+    flex-direction: column;
+  }
+
+  .actions .btn {
+    width: 100%;
+    margin-right: 0;
+    margin-bottom: 5px;
+  }
+}

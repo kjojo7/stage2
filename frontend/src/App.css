@@ -1,0 +1,33 @@
+.app-container {
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.app-header {
+  background: white;
+  border-bottom: 1px solid #ccc;
+  padding: 12px 15px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 15px;
+}
+
+.app-header h2 {
+  margin: 0;
+  font-size: 1em;
+}
+
+.btn-logout {
+  padding: 6px 12px;
+  border: 1px solid #000;
+  background-color: white;
+  color: black;
+  font-size: 0.85em;
+  cursor: pointer;
+}
+
+.btn-logout:hover {
+  background-color: #f0f0f0;
+}
